@@ -295,7 +295,7 @@ Unfortunately, three of the red coins are on the ship, which isn't available in 
 
 Many of the red coins are also hidden within clams. You'll have to swim next to the clam, then stop before it opens. Otherwise, you'll be knocked back. When Faster Swimming is enabled, this will warp you to the surface, making this even more frustrating. There are no red coins in the Ocean Cave.
 
-In OMM Rebirth, you can simply throw Cappy upwards to collect the red coins. For collecting the star, you can jump from the Blast To The Stone Pillar ledge, or perform a [Vertical Cap Bounce](advice#vertical-cap-bounce). If you can't do this, you'll have to enter the Ship, then open the chests to get the ship to appear on the water's surface. You can also collect the coins in the clams by simply throwing Cappy at them.
+In OMM Rebirth, you can simply throw Cappy upwards to collect the red coins. For collecting the star, you can jump from the Blast To The Stone Pillar ledge, or perform a [Vertical Cap Bounce](omm#vertical-cap-bounce). If you can't do this, you'll have to enter the Ship, then open the chests to get the ship to appear on the water's surface. You can also collect the coins in the clams by simply throwing Cappy at them.
 
 ### Blast To The Stone Pillar
 You'll need the cannon for this Star, which can't be opened in Act 1. Once the cannon is opened, aim for directly above the stalagmite, about the center of the cloud in the background.
