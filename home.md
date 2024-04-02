@@ -1,3 +1,5 @@
+# MarioHunt Wiki
+
 (Note: This is a WIP.)
 
 Welcome to the MarioHunt Wiki! Feel free to contribute any additional advice via a Pull Request.
