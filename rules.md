@@ -29,7 +29,7 @@ That's pretty much all of the rules. Now for what isn't allowed in gameplay.
    - Skipping ahead: Some players might be clever and try to use Mips Clip or BLJs to skip chunks of the game. Unless this is an any% run, they will be warped back to the start if they try.
    - Camping: Runners should not hide in unreachable areas. Hunters should not sit in levels, waiting for others to enter. Trying to stay in text boxes or menus for too long will be punished or prevented. **Standing next to Stars to prevent Runners from collecting them is also frowned upon.**
    - Stalling: Runners should not run around aimlessly. This does nothing but waste everyone's time. Runners will be punished for constantly entering the same areas over and over.
-   - Cross-Teaming: If you're Hunter, you're Hunter. You can't grab Stars and Red Coins. You *can* grab secrets, attack King Whomp, etc, but this helps the Runners. Don't do it. Pushing the Cap Switches generally helps the Runners too.
+   - Cross-Teaming: If you're Hunter, you're Hunter. You can't grab Stars, Red Coins, or secrets. You *can* attack King Whomp, hit exclamation boxes, etc, but this helps the Runners. Don't do it. Pushing the Cap Switches generally helps the Runners too.
 
 ## MORALLY AMBIGUOUS ACTS:
 These are *technically* allowed, but may annoy some people.
