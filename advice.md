@@ -64,7 +64,7 @@ You can't dive in that!
 Generally, you'll want to **Roll** by crouching and mashing B.
 Roll down a slope, and you'll go even faster.
 
-For more information about OMM tech, visit [this page](omm.md).
+For more information about OMM tech, visit [this page](omm).
 
 # Hunters
 

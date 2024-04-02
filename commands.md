@@ -1,7 +1,7 @@
 # COMMANDS:
 These likely won't be necessary, since the menu exists now. However, I have kept them here for completeness.
 
-Important commands are in bold. All commands except /mh (no arguments) are moderator, host, or MarioHunt developer only. If you are still confused, read the wiki [here](wiki/home.md)
+Important commands are in bold. All commands except /mh (no arguments) are moderator, host, or MarioHunt developer only. If you are still confused, read the wiki [here](wiki/home)
 
 **/mh**: Displays command list. Add a number to go to a certain page. Do /mh [COMMAND] to run the specified command. Do /mh [COMMAND] [PARAMETER] to add parameters. If nothing is entered, the menu will be opened.
 
@@ -27,7 +27,7 @@ Important commands are in bold. All commands except /mh (no arguments) are moder
 
 /mh leave [NAME|ID] - Lets the specified player leave the course (or yourself if not specified).
 
-**/mh mode [NORMAL|SWAP|MINI]** - Change game mode. In Runner Swap mode, when a runner is defeated, a random hunter becomes a runner. MiniHunt is a new gamemode described [here](wiki/mini.md).
+**/mh mode [NORMAL|SWAP|MINI]** - Change game mode. In Runner Swap mode, when a runner is defeated, a random hunter becomes a runner. MiniHunt is a new gamemode described [here](wiki/mini).
 
 /mh starmode [ON|OFF] - Toggles using stars to leave a stage as opposed to the timer, like in the old days of MarioHunt.
 

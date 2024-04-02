@@ -75,7 +75,7 @@ Full details for a 16 player lobby:
 Randomy *adds* this amount of players to be Runners, without affecting the existing Runners. Selecting "auto" adds an "ideal" amount of Runners, like the formula above. If there are already an ideal amount, or more than the ideal amount, nothing happens.
 
 ### Gamemode
-Sets the gamemode. Options are Normal, Swap, and Mini. Normal and Swap are described [here](rules.md), while MiniHunt is described [here](mini.md).
+Sets the gamemode. Options are Normal, Swap, and Mini. Normal and Swap are described [here](rules), while MiniHunt is described [here](mini).
 
 ### Stop
 Stops the game. Use this if an emergency happens. The game can then be started again with **Continue** in the Start submenu.

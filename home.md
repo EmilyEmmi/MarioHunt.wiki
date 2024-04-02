@@ -7,40 +7,40 @@ ALSO: Throughout this wiki, "Standard Mode" or "Standard Modes" will be referenc
 This refers to both Normal and Swap mode, which have similar gameplay.
 
 ## Getting Started
-[Running a Game](running.md)
+[Running a Game](running)
 
-[Navigating the Menu](menu.md)
+[Navigating the Menu](menu)
 
-[Rules for MarioHunt](rules.md)
+[Rules for MarioHunt](rules)
 
-[Rules for MiniHunt](mini.md)
+[Rules for MiniHunt](mini)
 
-[FAQ (or questions I expect to be frequently asked)](faq.md)
+[FAQ (or questions I expect to be frequently asked)](faq)
 
 ## Technical Information
-[Runners and Hunters](team.md)
+[Runners and Hunters](team)
 
-[Changes from Vanilla](mhchanges.md)
+[Changes from Vanilla](mhchanges)
 
 ## Gameplay Tips
-[Standard Modes](advice.md)
+[Standard Modes](advice)
 
-[MiniHunt Advice](miniadvice.md)
+[MiniHunt Advice](miniadvice)
 
-[Level Breakdown](breakdown.md)
+[Level Breakdown](breakdown)
 
-[OMM Rebirth](omm.md)
+[OMM Rebirth](omm)
 
 ## Other Stuff
-[Hard Mode and Extreme Mode](hard.md)
+[Hard Mode and Extreme Mode](hard)
 
-[Spectate Mode](spectate.md)
+[Spectate Mode](spectate)
 
 ## For Modders/Translators
-[MarioHunt API](api.md)
+[MarioHunt API](api)
 
-[Rom Hack Compatibility](romhack.md)
+[Rom Hack Compatibility](romhack)
 
-[Contributing Code](modding.md)
+[Contributing Code](modding)
 
-[Contributing a Language](lang.md)
+[Contributing a Language](lang)

@@ -1,7 +1,7 @@
 # Running a Game
 **FIRST: If you are playing in one of the Standard modes (Normal and Swap) make sure you reset the save file (/mh start reset, or "Reset Alt Save") in the menu. ** Unless you're continuing a past game, of course. Don't worry about this with MiniHunt.
 
-Previously, you had to type commands for every single thing. However, thanks to Blocky, there is now a built-in menu that can do it instead. If you would like to know the commands anyway, check [here](commands.md).
+Previously, you had to type commands for every single thing. However, thanks to Blocky, there is now a built-in menu that can do it instead. If you would like to know the commands anyway, check [here](commands).
 
 Setting up a game is a simple 3-step process.
 ## Step 1: Settings
@@ -56,4 +56,4 @@ Go to the MarioHunt menu, select Start, and select an option (usually "Main" or 
 But don't forget that you can do stuff mid-game, too. If there aren't enough Runners, use **Add Runners** to add more runners at random (or select "auto").
 You can also use **Flip Team** in case someone loses their role by disconnecting.
 
-That's it! If you want to know how to play, check the [MarioHunt rules](rules.md) or [MiniHunt rules](mini.md).
+That's it! If you want to know how to play, check the [MarioHunt rules](rules) or [MiniHunt rules](mini).

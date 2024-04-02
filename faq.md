@@ -47,7 +47,7 @@ If it's your own mod, try using the MarioHunt API to make it compatible.
 Don't worry, you can still use it. There may be some minor issues, however, such as getting trapped in certain areas.
 
 ## How is [player] so good?
-Practice, I guess? Knowing speedrunning techniques helps a lot. A lot of advice is available [here](breakdown.md).
+Practice, I guess? Knowing speedrunning techniques helps a lot. A lot of advice is available [here](breakdown).
 
 ## Can I get the Dev role?
 No.

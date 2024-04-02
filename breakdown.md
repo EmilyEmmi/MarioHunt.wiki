@@ -152,7 +152,7 @@ In this section, I will go over every course in vanilla Super Mario 64, and give
 
 Princess Peach's Castle. Unfortunatly, the Toads and Princess Peach have been sealed within the castle walls by Bowser! It's up to the Runners to stop him and save Princess Peach. And the Toads too, I guess.
 
-If you've read the [advice page](advice.md), you'll know how dangerous this castle is. Luckily, there's some special techniques you can use to gain the upper hand.
+If you've read the [advice page](advice), you'll know how dangerous this castle is. Luckily, there's some special techniques you can use to gain the upper hand.
 
 ### Painting Skip
 By pausing right before entering a painting, then unpausing, you can skip the transition to get into levels faster. Remember that this only works for paintings; other kinds of warps, like for the Secret Aquarium, won't work.
@@ -200,7 +200,7 @@ This star is impossible without opening the cannon, right? WRONG. Long jump from
 Use the technique above to collect all 8 Red Coins early. Don't forget the one behind the gate, below the entrance to the mountain.
 
 ### Mario Wings To The Sky
-With the vanilla moveset, you can't get this one without the wing cap. But using OMM Rebirth, the [gork jump](advice.md#gork-jump), and some Homing Cappy Throws, this star can be conquered with no wing cap or cannon use at all!
+With the vanilla moveset, you can't get this one without the wing cap. But using OMM Rebirth, the [gork jump](advice#gork-jump), and some Homing Cappy Throws, this star can be conquered with no wing cap or cannon use at all!
 
 ### Behind Chain Chomp's Gate
 You can go for this one first if you've got a significant lead or if the Hunters are focused on another player. If you don't, wait for the Hunters to spread out, then go for it.
@@ -295,7 +295,7 @@ Unfortunately, three of the red coins are on the ship, which isn't available in 
 
 Many of the red coins are also hidden within clams. You'll have to swim next to the clam, then stop before it opens. Otherwise, you'll be knocked back. When Faster Swimming is enabled, this will warp you to the surface, making this even more frustrating. There are no red coins in the Ocean Cave.
 
-In OMM Rebirth, you can simply throw Cappy upwards to collect the red coins. For collecting the star, you can jump from the Blast To The Stone Pillar ledge, or perform a [Vertical Cap Bounce](advice.md#vertical-cap-bounce). If you can't do this, you'll have to enter the Ship, then open the chests to get the ship to appear on the water's surface. You can also collect the coins in the clams by simply throwing Cappy at them.
+In OMM Rebirth, you can simply throw Cappy upwards to collect the red coins. For collecting the star, you can jump from the Blast To The Stone Pillar ledge, or perform a [Vertical Cap Bounce](advice#vertical-cap-bounce). If you can't do this, you'll have to enter the Ship, then open the chests to get the ship to appear on the water's surface. You can also collect the coins in the clams by simply throwing Cappy at them.
 
 ### Blast To The Stone Pillar
 You'll need the cannon for this Star, which can't be opened in Act 1. Once the cannon is opened, aim for directly above the stalagmite, about the center of the cloud in the background.

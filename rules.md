@@ -1,5 +1,5 @@
 # Da Rulz (Standard Modes)
-This includes rules for both Normal and Swap mode. Click [here](mini.md) for MiniHunt rules.
+This includes rules for both Normal and Swap mode. Click [here](mini) for MiniHunt rules.
 
 ## THE GOAL:
 **Runners** have to beat the game.
