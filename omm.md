@@ -58,8 +58,8 @@ Unlike in standard Mario 64, every star can be obtained at once (when enabled). 
 
 Each of the 3 caps has new abilities (when enabled).
 
-**Wing Cap**: Works like the Red Star powerup from Super Mario Galaxy. You can fly infinitely, and hold B to stop and turn.
+**Wing Cap**: Works like the Red Star powerup from Super Mario Galaxy. You can fly infinitely, and hold B to stop and turn. You can also press B twice in mid-air to take off.
 
 **Vanish Cap**: You can travel through thin walls with enough speed.
 
-**Metal Cap**: Destroys anything and everything, including Thwomps and rolling rocks.
+**Metal Cap**: Destroys anything and everything, including Thwomps and rolling rocks. Can also defeat King Whomp instantly.
