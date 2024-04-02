@@ -7,7 +7,7 @@ ALSO: Throughout this wiki, "Standard Mode" or "Standard Modes" will be referenc
 This refers to both Normal and Swap mode, which have similar gameplay.
 
 ## Getting Started
-[Running a Game](running.md)
+[Running a Game](running)
 
 [Navigating the Menu](menu.md)
 
