@@ -68,8 +68,5 @@ Tell them to type /rules.
 You can still try to tell them; they might understand the command format.
 Or, if their language is supported, write "/lang [their language abbreviation]" in the chat.
 
-## How do I unlock the secret option?
-Your pursuit for this is as a 1UP pursues Mario.
-
 ## What's LuigiHunt?
 What are you talking about? There is no such thing.
